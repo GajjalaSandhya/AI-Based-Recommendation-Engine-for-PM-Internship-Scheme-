@@ -1,0 +1,78 @@
+.home-page {
+    padding: 20px;
+    min-height: 70vh;
+  }
+  
+  .container {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  .page-header {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .page-header h2 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+  }
+  
+  .subtitle {
+    color: #7f8c8d;
+    font-size: 1.1rem;
+  }
+  
+  .jobs-list {
+    margin-top: 20px;
+  }
+  
+  .loading, .error, .no-jobs {
+    text-align: center;
+    padding: 60px 20px;
+  }
+  
+  .loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .spinner {
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #4CAF50;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+    margin-bottom: 20px;
+  }
+  
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  
+  .error h3 {
+    color: #e74c3c;
+    margin-bottom: 10px;
+  }
+  
+  .retry-btn {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 15px;
+  }
+  
+  .retry-btn:hover {
+    background-color: #45a049;
+  }
+  
+  .no-jobs h3 {
+    color: #7f8c8d;
+    margin-bottom: 10px;
+  }

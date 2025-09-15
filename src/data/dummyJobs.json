@@ -1,0 +1,35 @@
+{
+    "message": "Top internship recommendations",
+    "recommendations": [
+      {
+        "job_id": "101",
+        "job_title": "Product Management Intern",
+        "job_description": "Work with senior product managers to develop product strategies, conduct user research, and analyze market trends. You'll participate in all phases of the product lifecycle.",
+        "score": 9.5,
+        "reason": "Strong match with your background in business analysis and user experience design. Your coursework in product management aligns perfectly with this role.",
+        "company": "TechInnovate Inc.",
+        "location": "San Francisco, CA",
+        "type": "Internship"
+      },
+      {
+        "job_id": "102", 
+        "job_title": "AI Product Analyst Intern",
+        "job_description": "Analyze user behavior data for our AI-powered products, create dashboards, and provide insights to the product team to inform decision-making.",
+        "score": 8.8,
+        "reason": "Your skills in data analysis and interest in AI make you a great fit. Previous project experience with analytics tools is a strong plus.",
+        "company": "DataDrive Solutions",
+        "location": "Remote",
+        "type": "Internship"
+      },
+      {
+        "job_id": "103",
+        "job_title": "Junior Product Owner",
+        "job_description": "Assist in maintaining product backlogs, writing user stories, and collaborating with development teams to deliver features on schedule.",
+        "score": 8.2,
+        "reason": "Your agile methodology knowledge and technical background provide a good foundation for this role. Show strong potential for growth.",
+        "company": "AgileWorks",
+        "location": "New York, NY", 
+        "type": "Internship"
+      }
+    ]
+  }

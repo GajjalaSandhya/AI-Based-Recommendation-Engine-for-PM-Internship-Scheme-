@@ -1,0 +1,74 @@
+.job-card {
+    border: 1px solid #e1e4e8;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 15px 0;
+    cursor: pointer;
+    transition: box-shadow 0.3s ease;
+    background-color: white;
+  }
+  
+  .job-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+  }
+  
+  .job-header h3 {
+    margin: 0;
+    color: #2c3e50;
+    flex: 1;
+  }
+  
+  .match-score {
+    margin-left: 15px;
+  }
+  
+  .score-badge {
+    background-color: #4CAF50;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: bold;
+  }
+  
+  .job-card p {
+    margin: 5px 0;
+    color: #555;
+  }
+  
+  .job-description {
+    color: #777;
+    font-style: italic;
+    margin: 10px 0 !important;
+  }
+  
+  .reason-preview {
+    background-color: #f8f9fa;
+    padding: 10px;
+    border-radius: 4px;
+    margin: 10px 0;
+    font-size: 0.9rem;
+    color: #555;
+  }
+  
+  .view-details-btn {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 100%;
+  }
+  
+  .view-details-btn:hover {
+    background-color: #45a049;
+  }
